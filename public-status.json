@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-29T17:13:00Z",
+  "reviewedAt": "2026-11-29T17:56:00Z",
   "activeMilestone": {
     "id": "M0",
     "title": "Ordinary ChatGPT in the existing Campaign Assistant"
@@ -9,20 +9,20 @@
   "verifiedCriteria": 0,
   "totalCriteria": 8,
   "source": {
-    "commit": "b5d748221fa83b3488a127ffc73f50a480562097",
-    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/b5d748221fa83b3488a127ffc73f50a480562097/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
-    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/b5d748221fa83b3488a127ffc73f50a480562097/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
+    "commit": "9f3caae51135ac1658d0f51b4cbe5d13efa6bb36",
+    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/9f3caae51135ac1658d0f51b4cbe5d13efa6bb36/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
+    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/9f3caae51135ac1658d0f51b4cbe5d13efa6bb36/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
   },
   "engineeringProgress": {
-    "summary": "Historical provenance review covers all 61 recovered KB records; four combined database trials and 44 synthetic credit-route policy tests passed. No canonical adoption or provider change.",
+    "summary": "Original Roadmap v2 source recovered exactly; original-schema KB recovery reproduces all 3,899 current records and complete search indexes byte-for-byte. M0 dual-pin proposal verified in isolation, not adopted.",
     "items": [
-      "Latest retained diagnostic DCH candidate: 265/265 frontend tests, 254 selected native tests and verified offline startup.",
-      "Standalone ABI 7/7, streaming characterization 18/18 and proposed terminal handling 27/27; no protected repair adopted.",
-      "All 61 restored historical KB records reviewed: 57 bounded corroborations, two stale or superseded, two exact-authority claims unresolved. All held.",
-      "Four combined six-row delta and full-text repair trials preserved exact prior rows and index content; canonical database unchanged.",
-      "Credit-funded API route research: 44/44 synthetic tests, no account/price/grant verification or provider invocation. Existing ordinary-ChatGPT requirement remains blocked; no owner-approved route substitution.",
-      "Worker assignments held; formal predecessor disposition, independently isolated live runtime, 48 application warnings and Foundry acceptance remain unresolved."
+      "Latest retained diagnostic desktop candidate: 265/265 frontend tests, 254 selected native tests, verified offline startup.",
+      "Original owner-selected Library Roadmap v2 recovered from merged PR #23; four versions, eight reversible reconstruction checks, original and effective pins distinguished.",
+      "Original-schema KB quarantine: all 61 historical rows held, 3,899 exact logical rows, 37 search-index entries restored, original builder and verifier pass. Fresh reconstruction byte-identical; ten query modes pass.",
+      "M0 dual-pin evidence-register proposal: seven checks, five historical receipts, all eight original criteria preserved, zero accepted.",
+      "Credit-funded route research remains synthetic only; governing ordinary-ChatGPT requirement conflict unresolved. No account or provider change.",
+      "Worker delivery held; canonical writer/authority, formal predecessor disposition, independently isolated live runtime, compiler warnings and Foundry acceptance remain open."
     ],
-    "next": "Resolve the provider requirement with a conforming supported route or explicit owner decision. Preserve worker delivery hold, reconcile protected repair history, and review guarded canonical KB adoption without restoring stale authority."
+    "next": "Review canonical adoption of the reproducible recovery and roadmap lineage separately from the provider decision. Preserve existing provider contract, exact worker delivery hold and M0 0/8."
   }
 }
