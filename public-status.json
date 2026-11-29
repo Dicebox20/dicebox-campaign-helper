@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-29T17:56:00Z",
+  "reviewedAt": "2026-11-29T18:26:00Z",
   "activeMilestone": {
     "id": "M0",
     "title": "Ordinary ChatGPT in the existing Campaign Assistant"
@@ -9,20 +9,20 @@
   "verifiedCriteria": 0,
   "totalCriteria": 8,
   "source": {
-    "commit": "9f3caae51135ac1658d0f51b4cbe5d13efa6bb36",
-    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/9f3caae51135ac1658d0f51b4cbe5d13efa6bb36/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
-    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/9f3caae51135ac1658d0f51b4cbe5d13efa6bb36/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
+    "commit": "4b02943824344bab5b00474eb7b3953c75d5836b",
+    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/4b02943824344bab5b00474eb7b3953c75d5836b/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
+    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/4b02943824344bab5b00474eb7b3953c75d5836b/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
   },
   "engineeringProgress": {
-    "summary": "Original Roadmap v2 source recovered exactly; original-schema KB recovery reproduces all 3,899 current records and complete search indexes byte-for-byte. M0 dual-pin proposal verified in isolation, not adopted.",
+    "summary": "Verified isolated transaction repair, exact original-source quarantine lineage, and strict preservation verifier; durable synthetic reservation tests passed. No canonical adoption or provider change.",
     "items": [
       "Latest retained diagnostic desktop candidate: 265/265 frontend tests, 254 selected native tests, verified offline startup.",
-      "Original owner-selected Library Roadmap v2 recovered from merged PR #23; four versions, eight reversible reconstruction checks, original and effective pins distinguished.",
-      "Original-schema KB quarantine: all 61 historical rows held, 3,899 exact logical rows, 37 search-index entries restored, original builder and verifier pass. Fresh reconstruction byte-identical; ten query modes pass.",
-      "M0 dual-pin evidence-register proposal: seven checks, five historical receipts, all eight original criteria preserved, zero accepted.",
-      "Credit-funded route research remains synthetic only; governing ordinary-ChatGPT requirement conflict unresolved. No account or provider change.",
-      "Worker delivery held; canonical writer/authority, formal predecessor disposition, independently isolated live runtime, compiler warnings and Foundry acceptance remain open."
+      "Original Roadmap v2 recovered; four exact variants, eight reconstruction checks and seven M0 dual-pin proposal checks. No adoption.",
+      "Original-schema KB recovery independently byte-identical, 3,899 logical records and 37 missing index entries restored; ten transaction tests and ten query modes passed.",
+      "All 61 held historical statements mapped to original source ranges; all 30 overlay files regenerated exactly. Strict verifier: 13/13 characterization cases, nine false acceptances identified in original narrow verifier.",
+      "Durable credit-route research: 61/61 synthetic tests (44 prior, 17 new); no real provider/account/billing verification or route change.",
+      "Worker delivery held; canonical writer/authority, formal predecessor disposition, independent live isolation, compiler/repair history and Foundry acceptance remain unresolved."
     ],
-    "next": "Review canonical adoption of the reproducible recovery and roadmap lineage separately from the provider decision. Preserve existing provider contract, exact worker delivery hold and M0 0/8."
+    "next": "Guarded preservation-only KB adoption review with strict verification; resolve governing provider requirement through conforming supported route or explicit owner decision. Keep worker delivery and runtime gates held; M0 0/8."
   }
 }
