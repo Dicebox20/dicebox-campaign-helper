@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-29T07:37:38Z",
+  "reviewedAt": "2026-11-29T09:16:00Z",
   "activeMilestone": {
     "id": "M0",
     "title": "Ordinary ChatGPT in the existing Campaign Assistant"
@@ -9,20 +9,20 @@
   "verifiedCriteria": 0,
   "totalCriteria": 8,
   "source": {
-    "commit": "c19de1bc0bb15ab3a9369d94ec57ea5c1b080cfb",
-    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/c19de1bc0bb15ab3a9369d94ec57ea5c1b080cfb/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
-    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/c19de1bc0bb15ab3a9369d94ec57ea5c1b080cfb/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
+    "commit": "623faf1fbf8da07fd64cd5b9f7ed4df1ccb5aba6",
+    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/623faf1fbf8da07fd64cd5b9f7ed4df1ccb5aba6/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
+    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/623faf1fbf8da07fd64cd5b9f7ed4df1ccb5aba6/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
   },
   "engineeringProgress": {
-    "summary": "Native tool-enabled desktop candidate built; live tool execution not yet verified.",
+    "summary": "Corrected native DCH candidate renders its Campaign Assistant and executes a read-only native catalog operation in an isolated offline runtime.",
     "items": [
-      "Workspace dependency repair verified; 69/69 focused regression tests passed.",
-      "T187 isolated candidate: 265/265 focused regression tests; frontend and native Cargo checks passed.",
-      "Official Tauri executable build succeeded. Candidate is retained, not installed or launched.",
-      "Installed preview responds to chat; callable development tools and authenticated provider identity remain unverified.",
-      "T196 synthetic admission fixture: 37/37 tests; native adoption outstanding.",
-      "Foundry module installation differs from source; live parity and disposable-world verification outstanding."
+      "Workspace dependency repair: 69/69 focused regression tests passed.",
+      "Tool-enabled T187 successor: 265/265 regression tests; 394 source pins; official Tauri native build passed.",
+      "Windows debug path compatibility: 20/20 unit and host/contained integration checks, including junction-escape rejection.",
+      "Actual final executable: responsive native window, rendered chat composer and verified read-only empty-project catalog receipt. No live provider request.",
+      "Separate standard-user isolation observed on a synthetic process; complete exit receipt outstanding; temporary accounts and profiles removed.",
+      "48 original compiler warnings, protected-tool integration, Bridge delivery and Foundry disposable-world parity remain outstanding."
     ],
-    "next": "Safely launch the source-matched candidate and prove an actual supported ChatGPT read-only native tool call with a verified receipt. Preserve M0 gates and existing user data."
+    "next": "Establish owner-controlled Sign in with ChatGPT and obtain an independently verified model-originated read-only native tool receipt. Preserve existing user data and M0 acceptance gates."
   }
 }
