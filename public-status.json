@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-29T13:01:00Z",
+  "reviewedAt": "2026-11-29T13:10:00Z",
   "activeMilestone": {
     "id": "M0",
     "title": "Ordinary ChatGPT in the existing Campaign Assistant"
@@ -9,20 +9,19 @@
   "verifiedCriteria": 0,
   "totalCriteria": 8,
   "source": {
-    "commit": "6e4815db303062f1abb09e743d9d8204016a307c",
-    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/6e4815db303062f1abb09e743d9d8204016a307c/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
-    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/6e4815db303062f1abb09e743d9d8204016a307c/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
+    "commit": "820a53bd19e1762e2d84fff2d76109e5bc40b80f",
+    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/820a53bd19e1762e2d84fff2d76109e5bc40b80f/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
+    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/820a53bd19e1762e2d84fff2d76109e5bc40b80f/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
   },
   "engineeringProgress": {
-    "summary": "Native receipt observability candidate built and tested in isolation; prior offline startup verified, actual authenticated ChatGPT tool execution remains outstanding.",
+    "summary": "Diagnostic native receipt candidate built, tested and verified in offline DCH startup. Live authenticated model-originated tool acceptance remains outstanding.",
     "items": [
-      "Prior T187 successor: verified offline desktop startup and native catalog receipt, 20/20 sandbox guard checks, 244 distinct native contract tests passed.",
-      "Debug native runtime receipt trace proposal: 80/80 selected Rust tests including three added tests; 265/265 frontend regressions; official native build succeeded. Not launched or adopted.",
-      "New diagnostic emits only validated native receipt fields and hashed call ID after completed tool continuation. Existing chat layout unchanged; independent live capture still required.",
-      "KB isolated rebuild: all 3,899 existing records preserved plus 61 recovered historical records, held for review. Index repair trial passed; no canonical migration.",
-      "Local roadmap/card and first-live-receipt protocol updated; governing roadmap fingerprint remains unresolved.",
-      "Supported live authentication, Bridge delivery, original 48 compiler warnings and Foundry acceptance outstanding."
+      "T187 successor: 265/265 frontend regressions, 20/20 sandbox checks, 394 source pins; earlier 244 selected native tests passed.",
+      "Diagnostic successor: 80/80 selected native tests (three new receipt checks), 265/265 frontend regressions, official native build.",
+      "Exact diagnostic executable: responsive isolated Campaign Assistant, 149 accessible interface elements, native empty-project catalog PASS, no false runtime tool trace at startup, graceful exit.",
+      "KB isolated rebuild preserved 3,899 current rows and recovered 61 historical records held for provenance review. Additive index repair tested, not adopted.",
+      "Local records updated. Specific provider HTTP admission error diagnostic gap identified; correction not adopted. Roadmap provenance mismatch, 48 compiler warnings, Bridge delivery and Foundry acceptance remain open."
     ],
-    "next": "Establish a supported owner-controlled authenticated runtime and capture the first genuine model-originated native read-only receipt and matching runtime citation; preserve prior state and formal M0 gates."
+    "next": "Establish supported owner-controlled authenticated runtime and independently capture one genuine model-originated read-only native receipt from the diagnostic candidate; retain all acceptance gates."
   }
 }
