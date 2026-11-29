@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-29T16:00:00Z",
+  "reviewedAt": "2026-11-29T17:13:00Z",
   "activeMilestone": {
     "id": "M0",
     "title": "Ordinary ChatGPT in the existing Campaign Assistant"
@@ -9,20 +9,20 @@
   "verifiedCriteria": 0,
   "totalCriteria": 8,
   "source": {
-    "commit": "4a29808a38950a72ce281a52ecd2b02a4a81c6a8",
-    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/4a29808a38950a72ce281a52ecd2b02a4a81c6a8/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
-    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/4a29808a38950a72ce281a52ecd2b02a4a81c6a8/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
+    "commit": "b5d748221fa83b3488a127ffc73f50a480562097",
+    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/b5d748221fa83b3488a127ffc73f50a480562097/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
+    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/b5d748221fa83b3488a127ffc73f50a480562097/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
   },
   "engineeringProgress": {
-    "summary": "Standalone streaming terminal proposal passed 27 synthetic tests. Current official provider usage documentation confirms a mismatch with the governing ordinary-ChatGPT requirement.",
+    "summary": "Historical provenance review covers all 61 recovered KB records; four combined database trials and 44 synthetic credit-route policy tests passed. No canonical adoption or provider change.",
     "items": [
-      "Latest retained diagnostic DCH candidate: 265/265 frontend tests, 254 selected native tests, exact verified offline desktop startup.",
-      "Standalone ABI experiment: 7/7; prior SSE characterization: 18/18. New standalone terminal handling proposal: 27/27; no product repair adopted.",
-      "Official external ChatGPT plan sharing consumes the Work/Codex allowance or applicable credits; governing provider requirement remains blocked.",
-      "Subscription-linked API credit benefit is a possible owner-approved alternative, not adopted; separate API billing and entitlement checks remain.",
-      "Both previous worker reviews reported terminal and exact sender reconciled; distinct next assignments conditionally staged, live delivery pending.",
-      "KB recovery candidate and historical records held; formal predecessor disposition, independently isolated runtime, 48 compiler warnings and Foundry acceptance unresolved."
+      "Latest retained diagnostic DCH candidate: 265/265 frontend tests, 254 selected native tests and verified offline startup.",
+      "Standalone ABI 7/7, streaming characterization 18/18 and proposed terminal handling 27/27; no protected repair adopted.",
+      "All 61 restored historical KB records reviewed: 57 bounded corroborations, two stale or superseded, two exact-authority claims unresolved. All held.",
+      "Four combined six-row delta and full-text repair trials preserved exact prior rows and index content; canonical database unchanged.",
+      "Credit-funded API route research: 44/44 synthetic tests, no account/price/grant verification or provider invocation. Existing ordinary-ChatGPT requirement remains blocked; no owner-approved route substitution.",
+      "Worker assignments held; formal predecessor disposition, independently isolated live runtime, 48 application warnings and Foundry acceptance remain unresolved."
     ],
-    "next": "Obtain an owner-approved conforming supported provider route before a live trial. Reconcile protected repair history, formal predecessor disposition, runtime isolation and independent native receipt; keep M0 0/8."
+    "next": "Resolve the provider requirement with a conforming supported route or explicit owner decision. Preserve worker delivery hold, reconcile protected repair history, and review guarded canonical KB adoption without restoring stale authority."
   }
 }
