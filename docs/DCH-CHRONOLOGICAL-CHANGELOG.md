@@ -495,3 +495,13 @@ Generated from exact local `turn-ledger.jsonl` (179 records; original transcript
 - **Live acceptance:** supplemental procedure requires independently observed exact binary/process identity, owner-controlled supported authentication, genuine model-initiated read-only receipt and matching existing runtime citation. Best-effort debug stderr is not a signed attestation or proof of provider transport by itself. No new live provider or Foundry operation occurred.
 - **Continuity:** local roadmap and active card updated additively; governing roadmap unchanged. Historical KB recovery candidate and proposed index repair remain unadopted; recovered historical claims still require provenance review. Worker handoffs remain unconfirmed, not duplicated.
 - **Milestone:** M0 ACTIVE / NOT_ACCEPTED, **0/8**. Actual authenticated DCH tool execution remains outstanding.
+
+
+---
+
+### 2026-11-29 UTC — Diagnostic runtime receipt candidate offline startup verified
+
+- **Diagnostic candidate — BUILT / OFFLINE UI VERIFIED:** the exact retained native trace candidate SHA-256 `fcaa8d63cf309135111913947b2c121fadbf84e1bf19a2a0f7b123f7791fbdcb` passed the established isolated offline startup harness. A fresh zero-capability AppContainer rendered a responsive Campaign Assistant document and composer (149 accessible descendants), emitted a native read-only empty-project catalog receipt, and produced no false runtime-tool trace at startup. The application exited gracefully with code 0; the owned temporary process group and profile were cleaned and the retained executable preserved. No authenticated provider request, Foundry operation or production installation change occurred.
+- **Provider troubleshooting — DOCUMENTED GAP:** current official Sign in with ChatGPT public Responses and plan-usage scope documentation is consistent with the existing route. Known streamed errors are mapped to safe codes, but native non-success HTTP admission currently loses structured provider error distinctions and request correlation; a bounded, redacted diagnostic improvement remains proposed, not implemented.
+- **Historical KB provenance:** read-only review located multiple referenced historical commit objects in the two local historical repositories. Commit existence does not verify earlier tests, installation or owner acceptance. All 61 restored historical records remain held for provenance review; canonical KB and taxonomy unchanged.
+- **Records and acceptance:** local roadmap/card updated, governing roadmap preserved. Worker handoffs remain unconfirmed and were not duplicated. M0 ACTIVE / NOT_ACCEPTED, **0/8**. The highest priority remains a supported owner-controlled authenticated runtime and an independently verified genuine model-originated native tool receipt.
