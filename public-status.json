@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-29T14:49:00Z",
+  "reviewedAt": "2026-11-29T15:28:00Z",
   "activeMilestone": {
     "id": "M0",
     "title": "Ordinary ChatGPT in the existing Campaign Assistant"
@@ -9,19 +9,19 @@
   "verifiedCriteria": 0,
   "totalCriteria": 8,
   "source": {
-    "commit": "61e41262e1155914d09d4d17e6424850de5e6c45",
-    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/61e41262e1155914d09d4d17e6424850de5e6c45/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
-    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/61e41262e1155914d09d4d17e6424850de5e6c45/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
+    "commit": "1e883852a70777a8d354ec78f45014416206b595",
+    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/1e883852a70777a8d354ec78f45014416206b595/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
+    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/1e883852a70777a8d354ec78f45014416206b595/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
   },
   "engineeringProgress": {
-    "summary": "Exact diagnostic candidate remains built, tested and offline-startup verified. Portable owner-controlled live preflight kit and receipt validator prepared; continuity cadence aligned.",
+    "summary": "Standalone ABI and exact pinned stream parser characterization verified; product corrections remain held. Historical provenance review advanced without adoption.",
     "items": [
-      "254/254 selected native and 265/265 frontend tests; actual isolated offline DCH startup and native catalog PASS.",
-      "Bounded HTTP admission diagnostics and read-only runtime receipt markers implemented in isolated candidate; no live provider acceptance.",
-      "Portable preflight checker rejects shared identity, altered candidate and nonempty WebView test directory; receipt structure validator 22/22 synthetic tests. No launch authority.",
-      "Canonical continuity helper now reports existing 35-minute goal, not hard limit; prior 487 records preserved, five fixture checks passed, monitor unchanged.",
-      "Both 003 reviews reported terminal; bounded 004 reviews staged, full prior reports and exact delivery pending. KB authority, compiler warnings, Foundry and product adoption outstanding."
+      "Current diagnostic candidate remains built, 254/254 selected native and 265/265 frontend tests passed; isolated offline GUI/catalog verified.",
+      "Existing native ABI clash reproduced; standalone typed declaration compiled with clash lint denied and passed 7/7. Product correction held pending fix-attempt history.",
+      "Exact parser extraction with 11 lock-matched dependencies passed 18 characterization tests reproducing eight gap behaviors; no correction applied.",
+      "11 of 61 historical KB rows reviewed: eight bounded corroborations, one stale active fact, two unresolved authority claims. All 61 remain held.",
+      "004 worker reports terminal; 005 UI assignments reported active. Predecessor disposition, isolated authenticated runtime, 48 compiler warnings, Foundry acceptance and product adoption remain open."
     ],
-    "next": "Establish a supported independently isolated owner-controlled Windows test environment and reconcile predecessor disposition, then verify genuine native receipt or bounded admission failure."
+    "next": "Reconcile stable issue and attempt history for the ABI and stream repairs; establish independently isolated supported owner-controlled runtime and resolve predecessor disposition before genuine native receipt acceptance."
   }
 }
