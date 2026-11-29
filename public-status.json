@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-29T11:22:00Z",
+  "reviewedAt": "2026-11-29T12:24:00Z",
   "activeMilestone": {
     "id": "M0",
     "title": "Ordinary ChatGPT in the existing Campaign Assistant"
@@ -9,20 +9,20 @@
   "verifiedCriteria": 0,
   "totalCriteria": 8,
   "source": {
-    "commit": "762be944c8ccc603fe31320bbcd77220b593d3ca",
-    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/762be944c8ccc603fe31320bbcd77220b593d3ca/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
-    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/762be944c8ccc603fe31320bbcd77220b593d3ca/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
+    "commit": "d4a7653b46f49d6bd7dc7e0daea4c238bafac15b",
+    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/d4a7653b46f49d6bd7dc7e0daea4c238bafac15b/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
+    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/d4a7653b46f49d6bd7dc7e0daea4c238bafac15b/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
   },
   "engineeringProgress": {
-    "summary": "Offline DCH startup and 244 native tests verified. First live tool acceptance protocol prepared; local records updated and KB reproducibility blocker diagnosed.",
+    "summary": "Offline DCH startup and 244 native tests verified; isolated KB recovery candidate preserves all current records and passes builder/verifier. Live tool acceptance remains outstanding.",
     "items": [
-      "T187 successor: 265/265 frontend regressions, 20/20 sandbox checks, 394 source pins, official native build.",
-      "Actual isolated desktop startup and native read-only empty-project catalog receipt verified; no live provider request.",
-      "244 distinct native Rust tests passed, 16 deliberately not run, zero executed failures.",
-      "Canonical KB integrity verified, but seed rebuild blocked by 78 invalid enum values in 27 historical seed files. Proposed six-row additive migration preserved all 3,899 existing rows; not adopted.",
-      "Local roadmap and active card updated; differing roadmap fingerprints and mirrors recorded, no authority promoted.",
-      "Exact first authenticated native runtime-status acceptance protocol prepared. Live provider, Bridge delivery, 48 application-build warnings and Foundry acceptance remain outstanding."
+      "T187 successor: 265/265 frontend regressions, 20/20 sandbox checks, 394 source pins, verified native build and offline rendered chat with native catalog receipt.",
+      "244 distinct native Rust tests passed; 16 deliberately not run, zero executed failures.",
+      "KB isolated rebuild using 254 seeds: all 3,899 current logical rows exactly preserved, 61 restored historical records held for provenance review; candidate 3,960 rows, zero FK violations. Not adopted.",
+      "Additive search-index repair passed in memory on both current and rebuilt database snapshots; 20/20 read-only query smokes. No canonical migration or index update.",
+      "Local records updated; roadmap authority fingerprint discrepancy remains open.",
+      "First live native receipt protocol prepared; supported authentication, Bridge live delivery, 48 application-build warnings and Foundry acceptance outstanding."
     ],
-    "next": "Establish a supported owner-controlled authenticated runtime and independently verify one genuine model-originated read-only native receipt; reconcile historical KB provenance before canonical rebuild."
+    "next": "Obtain supported owner-controlled authenticated runtime and independently verify a genuine model-originated native read-only receipt. Review restored historical records and compatibility taxonomy before adopting any KB repair."
   }
 }
