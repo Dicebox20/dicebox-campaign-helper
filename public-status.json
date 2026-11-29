@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-29T09:16:00Z",
+  "reviewedAt": "2026-11-29T10:41:00Z",
   "activeMilestone": {
     "id": "M0",
     "title": "Ordinary ChatGPT in the existing Campaign Assistant"
@@ -9,20 +9,20 @@
   "verifiedCriteria": 0,
   "totalCriteria": 8,
   "source": {
-    "commit": "623faf1fbf8da07fd64cd5b9f7ed4df1ccb5aba6",
-    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/623faf1fbf8da07fd64cd5b9f7ed4df1ccb5aba6/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
-    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/623faf1fbf8da07fd64cd5b9f7ed4df1ccb5aba6/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
+    "commit": "0241738b6ad2b90d6f4db4012d9b622ac023f51f",
+    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/0241738b6ad2b90d6f4db4012d9b622ac023f51f/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
+    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/0241738b6ad2b90d6f4db4012d9b622ac023f51f/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
   },
   "engineeringProgress": {
-    "summary": "Corrected native DCH candidate renders its Campaign Assistant and executes a read-only native catalog operation in an isolated offline runtime.",
+    "summary": "Offline DCH UI and native catalog verified; 244 distinct native contract tests passed, with authenticated tool execution still outstanding.",
     "items": [
-      "Workspace dependency repair: 69/69 focused regression tests passed.",
-      "Tool-enabled T187 successor: 265/265 regression tests; 394 source pins; official Tauri native build passed.",
-      "Windows debug path compatibility: 20/20 unit and host/contained integration checks, including junction-escape rejection.",
-      "Actual final executable: responsive native window, rendered chat composer and verified read-only empty-project catalog receipt. No live provider request.",
-      "Separate standard-user isolation observed on a synthetic process; complete exit receipt outstanding; temporary accounts and profiles removed.",
-      "48 original compiler warnings, protected-tool integration, Bridge delivery and Foundry disposable-world parity remain outstanding."
+      "Workspace dependency repair: 69/69 focused regression tests.",
+      "T187 successor: 265/265 frontend regressions, 394 source pins, official native build and 20/20 sandbox guard checks.",
+      "Actual isolated desktop startup: responsive rendered Campaign Assistant, native read-only empty-project catalog receipt, graceful exit.",
+      "Native Rust tests: 244 passed of 260 discovered; zero failures among executed tests; 16 deliberately not run.",
+      "Synthetic authentication, protected-tool, signed-receipt and file/process isolation contracts passed. No live provider login or receipt.",
+      "Fresh-profile elevated launch blocked before execution; no account, staging or app process created. Existing 48 application-build warnings, live Bridge delivery and Foundry parity remain outstanding."
     ],
-    "next": "Establish owner-controlled Sign in with ChatGPT and obtain an independently verified model-originated read-only native tool receipt. Preserve existing user data and M0 acceptance gates."
+    "next": "Establish an owner-controlled supported authenticated runtime and verify one actual model-originated read-only tool receipt. Preserve existing data and formal M0 acceptance gates."
   }
 }
