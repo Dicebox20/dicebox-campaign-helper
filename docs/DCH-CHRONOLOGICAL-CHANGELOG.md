@@ -484,3 +484,14 @@ Generated from exact local `turn-ledger.jsonl` (179 records; original transcript
 - **Search completeness — VERIFIED DIAGNOSTIC / PROPOSED REPAIR:** 37 missing full-text index entries in the current database and 17 in the recovery candidate. An additive, idempotent repair passed on both in-memory snapshots, with no changes to logical rows or existing index content. All 20 read-only query smoke tests passed. Neither index repair nor candidate migration has been adopted.
 - **Project records:** local roadmap and active card updated additively; governing Roadmap v2 and its historical fingerprint preserved. Candidate and evidence retained, temporary staging removed after reconciliation. Worker archive captures predate pending assignments; live Switchboard delivery remains unverified.
 - **Milestone:** M0 ACTIVE / NOT_ACCEPTED, **0/8**. Actual supported authenticated DCH runtime and model-originated native receipt remain outstanding; no new DCH launch, sign-in, provider invocation or Foundry operation.
+
+
+---
+
+### 2026-11-29 UTC — Debug native receipt observability candidate
+
+- **Native receipt observability — IMPLEMENTED / VERIFIED IN ISOLATION:** the existing conversation retains a validated runtime citation, but not the full native receipt. A one-file debug-only diagnostic proposal emits an allowlisted native runtime-status receipt after a validated matching function call and completed nonrecursive continuation. The call ID is hashed; no credentials, prompts, answers, model IDs or account fields are emitted. The existing chat layout is unchanged.
+- **Regression and native packaging:** 80/80 selected Rust tests passed, including three new trace tests; 265/265 frontend regressions passed. Official locked offline Tauri debug no-bundle build exit 0. Existing warning baselines remain 29 for native tests and 48 for application compilation. Retained candidate SHA-256 `fcaa8d63cf309135111913947b2c121fadbf84e1bf19a2a0f7b123f7791fbdcb` (27,205,120 bytes), not launched, installed or adopted. Prior verified offline candidate and original source preserved.
+- **Live acceptance:** supplemental procedure requires independently observed exact binary/process identity, owner-controlled supported authentication, genuine model-initiated read-only receipt and matching existing runtime citation. Best-effort debug stderr is not a signed attestation or proof of provider transport by itself. No new live provider or Foundry operation occurred.
+- **Continuity:** local roadmap and active card updated additively; governing roadmap unchanged. Historical KB recovery candidate and proposed index repair remain unadopted; recovered historical claims still require provenance review. Worker handoffs remain unconfirmed, not duplicated.
+- **Milestone:** M0 ACTIVE / NOT_ACCEPTED, **0/8**. Actual authenticated DCH tool execution remains outstanding.
