@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-29T18:26:00Z",
+  "reviewedAt": "2026-12-01T17:03:27Z",
   "activeMilestone": {
     "id": "M0",
     "title": "Ordinary ChatGPT in the existing Campaign Assistant"
@@ -12,17 +12,5 @@
     "commit": "4b02943824344bab5b00474eb7b3953c75d5836b",
     "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/4b02943824344bab5b00474eb7b3953c75d5836b/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
     "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/4b02943824344bab5b00474eb7b3953c75d5836b/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
-  },
-  "engineeringProgress": {
-    "summary": "Verified isolated transaction repair, exact original-source quarantine lineage, and strict preservation verifier; durable synthetic reservation tests passed. No canonical adoption or provider change.",
-    "items": [
-      "Latest retained diagnostic desktop candidate: 265/265 frontend tests, 254 selected native tests, verified offline startup.",
-      "Original Roadmap v2 recovered; four exact variants, eight reconstruction checks and seven M0 dual-pin proposal checks. No adoption.",
-      "Original-schema KB recovery independently byte-identical, 3,899 logical records and 37 missing index entries restored; ten transaction tests and ten query modes passed.",
-      "All 61 held historical statements mapped to original source ranges; all 30 overlay files regenerated exactly. Strict verifier: 13/13 characterization cases, nine false acceptances identified in original narrow verifier.",
-      "Durable credit-route research: 61/61 synthetic tests (44 prior, 17 new); no real provider/account/billing verification or route change.",
-      "Worker delivery held; canonical writer/authority, formal predecessor disposition, independent live isolation, compiler/repair history and Foundry acceptance remain unresolved."
-    ],
-    "next": "Guarded preservation-only KB adoption review with strict verification; resolve governing provider requirement through conforming supported route or explicit owner decision. Keep worker delivery and runtime gates held; M0 0/8."
   }
 }
