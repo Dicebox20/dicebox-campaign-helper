@@ -1,0 +1,125 @@
+{
+  "status": "SOURCE_ONLY_CANDIDATE_SPEC",
+  "oldSpecId": "dbx:foundry-spec:current-product-0.1.15-m1259-source-refresh-20261022",
+  "oldVerifierId": "dbx:foundry-verifier:current-product-0.1.15-m1259-source-refresh-20261022",
+  "oldSpecSha256": "9cf1d34c45cc0c112a6c9f2aa610673a7cc048d98a3ae1ee9fab2b3240312f14",
+  "oldReconstructedMatches": true,
+  "oldReconstructedSha256": "9cf1d34c45cc0c112a6c9f2aa610673a7cc048d98a3ae1ee9fab2b3240312f14",
+  "canonicalSpecification": {
+    "schemaVersion": "0.1.0",
+    "specId": "dbx:foundry-spec:current-product-0.1.15-v055-preservation-20261130",
+    "target": {
+      "packageId": "dicebox-campaign-helper",
+      "packageVersion": "0.1.15",
+      "foundryVersion": "14.367",
+      "systemId": "dnd5e",
+      "systemVersion": "5.3.3",
+      "adapterId": "program-scene-vertical-slice",
+      "adapterVersion": "0.1.15"
+    },
+    "artifacts": [
+      {
+        "artifactId": "dbx:foundry-artifact:adapter",
+        "kind": "adapter",
+        "version": "0.1.15",
+        "sha256": "ab63f49dad74f00de09f84f4c4a89c857c04bbd0bd631a18acdd72943dcfd8cd",
+        "source": "packages/dicebox-foundry/src/program-scene-vertical-slice.js"
+      },
+      {
+        "artifactId": "dbx:foundry-artifact:installer",
+        "kind": "installer",
+        "version": "0.1.15",
+        "sha256": "5a8e76dd385960a77caf52eda7012af950d21b583ffa32855dc9c49fb3cba0f0",
+        "source": "packages/dicebox-foundry/src/ascendancy-installer.js"
+      },
+      {
+        "artifactId": "dbx:foundry-artifact:package",
+        "kind": "package",
+        "version": "0.1.15",
+        "sha256": "1dd01cd3391a9c0687e64e5d2f7311efe09d1e614ac9b5737355f3b42135dbe5",
+        "source": "packages/dicebox-foundry/ascendancy-campaign-package.json"
+      },
+      {
+        "artifactId": "dbx:foundry-artifact:runtime",
+        "kind": "runtime",
+        "version": "14.367",
+        "sha256": "31d9655e77eed5e0e94dab33421e63537a14251df994296c3c039ce019192a1b",
+        "source": "C:/Program Files/Foundry Virtual Tabletop/Foundry Virtual Tabletop.exe"
+      },
+      {
+        "artifactId": "dbx:foundry-artifact:worker",
+        "kind": "worker",
+        "version": "0.1.15",
+        "sha256": "c4f84edcf4f0be32d16d3e88592f2a6fb4a3b15bfa0c0f3992a611f7f400d724",
+        "source": "packages/dicebox-foundry/src/foundry-live-bridge.js"
+      }
+    ],
+    "specSha256": "7418a33617f37c2004d4d70950a2e499cc72bd9a276711166cf32741233c26d3",
+    "mutation": "disabled-until-exact-runtime-gate",
+    "noWrite": true
+  },
+  "verifierExpectation": {
+    "schemaVersion": "0.1.0",
+    "verifierId": "dbx:foundry-verifier:current-product-0.1.15-v055-preservation-20261130",
+    "sourceSpecId": "dbx:foundry-spec:current-product-0.1.15-v055-preservation-20261130",
+    "sourceSpecSha256": "7418a33617f37c2004d4d70950a2e499cc72bd9a276711166cf32741233c26d3",
+    "target": {
+      "packageId": "dicebox-campaign-helper",
+      "packageVersion": "0.1.15",
+      "foundryVersion": "14.367",
+      "systemId": "dnd5e",
+      "systemVersion": "5.3.3",
+      "adapterId": "program-scene-vertical-slice",
+      "adapterVersion": "0.1.15"
+    },
+    "expectedArtifacts": [
+      {
+        "artifactId": "dbx:foundry-artifact:adapter",
+        "kind": "adapter",
+        "version": "0.1.15",
+        "sha256": "ab63f49dad74f00de09f84f4c4a89c857c04bbd0bd631a18acdd72943dcfd8cd",
+        "source": "packages/dicebox-foundry/src/program-scene-vertical-slice.js"
+      },
+      {
+        "artifactId": "dbx:foundry-artifact:installer",
+        "kind": "installer",
+        "version": "0.1.15",
+        "sha256": "5a8e76dd385960a77caf52eda7012af950d21b583ffa32855dc9c49fb3cba0f0",
+        "source": "packages/dicebox-foundry/src/ascendancy-installer.js"
+      },
+      {
+        "artifactId": "dbx:foundry-artifact:package",
+        "kind": "package",
+        "version": "0.1.15",
+        "sha256": "1dd01cd3391a9c0687e64e5d2f7311efe09d1e614ac9b5737355f3b42135dbe5",
+        "source": "packages/dicebox-foundry/ascendancy-campaign-package.json"
+      },
+      {
+        "artifactId": "dbx:foundry-artifact:runtime",
+        "kind": "runtime",
+        "version": "14.367",
+        "sha256": "31d9655e77eed5e0e94dab33421e63537a14251df994296c3c039ce019192a1b",
+        "source": "C:/Program Files/Foundry Virtual Tabletop/Foundry Virtual Tabletop.exe"
+      },
+      {
+        "artifactId": "dbx:foundry-artifact:worker",
+        "kind": "worker",
+        "version": "0.1.15",
+        "sha256": "c4f84edcf4f0be32d16d3e88592f2a6fb4a3b15bfa0c0f3992a611f7f400d724",
+        "source": "packages/dicebox-foundry/src/foundry-live-bridge.js"
+      }
+    ],
+    "generatedFromCanonicalSpec": true,
+    "mutation": "disabled-until-exact-runtime-gate",
+    "noWrite": true
+  },
+  "changedArtifacts": [
+    "adapter",
+    "installer"
+  ],
+  "runtimePin": "historical expectation only; not freshly observed",
+  "runtimeAccepted": false,
+  "noWrite": true,
+  "noFoundryLaunch": true,
+  "tamperedSpecRejected": true
+}

@@ -1,0 +1,45 @@
+{
+  "executionAuthorized": false,
+  "lookupStatus": "TERMINAL",
+  "noFoundryWrite": true,
+  "noSend": true,
+  "noShell": true,
+  "noWrite": true,
+  "operation": "dicebox.development.fixed-build-status-read",
+  "productionPromotion": false,
+  "reason": null,
+  "receiptVerified": true,
+  "result": {
+    "approvalConsumed": true,
+    "artifactTreeSha256": "861d114629e6d3e0ab4c4086b48524123bbfd9d7ceaf1b941d25b6eac24139fa",
+    "buildStatus": "FAIL",
+    "compilerTreeSha256": "50d4c0aeea605618d7a1b7e9888fcdfcc8af5556072f9c0ad16ffaa304d0d81a",
+    "diagnosticCount": 1,
+    "diagnostics": [
+      {
+        "category": 1,
+        "code": 2322,
+        "line": 1,
+        "path": "apps/campaign-helper-desktop/src/index.ts"
+      }
+    ],
+    "diagnosticsTruncated": false,
+    "durationMs": 6161,
+    "emittedBytes": 0,
+    "emittedFiles": 0,
+    "exitCode": 2,
+    "intentSha256": "baad8ded4e5178e4ddc6e219b3c3d9c68e9e1ca51791f2577c4fcc0aed497499",
+    "nodeSha256": "9a4eb5f1c29c6a2e93852ead46b999e284a6a5ca8bab4d4e241d587d025a52de",
+    "operationId": "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+    "ownerApprovedRecordedOperation": true,
+    "recordSha256": "e9f0abc67a6eb34814694b11d16975b111a3f7d38bb805d8b3da24eedb509738",
+    "runnerSha256": "182a17072f4bba6c51d8aa7ba0ea0484f0d1619bef6d73b0278a63c22292ebdc",
+    "sourceFiles": 64,
+    "sourceTreeSha256": "8ebf95e47ec1e76b3f56a7320b60caa63130a8effe24f357a45ae1b2011a382a"
+  },
+  "runnableBundle": false,
+  "schemaVersion": "dch.fixed-build-status-read.v1",
+  "scope": "dch-frontend-typescript-emit",
+  "source": "native-owner-pinned-fixed-build-receipt",
+  "status": "PASS"
+}

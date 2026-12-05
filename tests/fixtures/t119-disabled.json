@@ -1,0 +1,18 @@
+{
+  "executionAuthorized": false,
+  "lookupStatus": "UNAVAILABLE",
+  "noFoundryWrite": true,
+  "noSend": true,
+  "noShell": true,
+  "noWrite": true,
+  "operation": "dicebox.development.fixed-build-status-read",
+  "productionPromotion": false,
+  "reason": "PINNED_BUILD_SCOPE_UNAVAILABLE",
+  "receiptVerified": false,
+  "result": null,
+  "runnableBundle": false,
+  "schemaVersion": "dch.fixed-build-status-read.v1",
+  "scope": "dch-frontend-typescript-emit",
+  "source": "native-owner-pinned-fixed-build-receipt",
+  "status": "UNAVAILABLE"
+}

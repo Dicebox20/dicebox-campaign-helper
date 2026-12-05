@@ -1,0 +1,21 @@
+{
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "resources": {
+      "target/release/node.exe": "node.exe",
+      "target/release/dch-packaging/node-v24.18.0-LICENSE.txt": "THIRD_PARTY_NOTICES/node-v24.18.0-LICENSE.txt"
+    },
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      },
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      }
+    }
+  }
+}

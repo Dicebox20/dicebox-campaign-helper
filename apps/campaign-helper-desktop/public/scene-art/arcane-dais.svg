@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+ <defs><radialGradient id="ring"><stop offset="0" stop-color="#695189"/><stop offset=".66" stop-color="#31364e"/><stop offset="1" stop-color="#172238"/></radialGradient><radialGradient id="core"><stop offset="0" stop-color="#f2e7ff"/><stop offset=".33" stop-color="#ba88ff"/><stop offset="1" stop-color="#49327c"/></radialGradient></defs>
+ <circle cx="128" cy="128" r="114" fill="url(#ring)" stroke="#9d9c94" stroke-width="13"/>
+ <circle cx="128" cy="128" r="92" fill="none" stroke="#a58dcc" stroke-width="3"/>
+ <circle cx="128" cy="128" r="77" fill="none" stroke="#cbb0ec" stroke-width="3" stroke-dasharray="6 8"/>
+ <path d="m128 50 67 115H61zM128 206 61 91h134z" fill="none" stroke="#c4b1e9" stroke-width="5"/>
+ <circle cx="128" cy="128" r="41" fill="url(#core)" stroke="#e7d5ff" stroke-width="5"/>
+ <path d="m128 90 18 37-18 38-18-38z" fill="#c8a9ff" stroke="#f6eaff" stroke-width="3"/>
+ <g fill="#a7f1f5"><circle cx="128" cy="36" r="7"/><circle cx="220" cy="128" r="7"/><circle cx="128" cy="220" r="7"/><circle cx="36" cy="128" r="7"/></g>
+</svg>

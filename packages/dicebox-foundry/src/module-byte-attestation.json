@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "0.1.0",
+  "source": "package-owned-pinned-module-sidecar",
+  "packageId": "dicebox-campaign-helper",
+  "packageVersion": "0.1.15",
+  "specId": "dbx:foundry-spec:current-product-0.1.15-v055-preservation-20261130",
+  "verifierId": "dbx:foundry-verifier:current-product-0.1.15-v055-preservation-20261130",
+  "modulePath": "src/module.js",
+  "moduleSha256": "37636e87150c4aa7385a2b9a4a4170f0000495c3a13526d2be0d54fb453781e2",
+  "moduleBytes": 115103,
+  "loadedByteClaim": "executing-module-url-response-matches-pinned-byte-identity"
+}
