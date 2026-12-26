@@ -18,3 +18,9 @@ docs/evidence/m0-bootstrap/dch-v3-static-served-pins-20261113-1432.json text eol
 
 # DCH M0 executable WebView evidence receipt must preserve exact LF hash on Windows.
 docs/evidence/m0-bootstrap/dch-native-desktop-transport-button-20261113-1533.json text eol=lf
+
+# Preserve the exact historically attested Windows CRLF checkout bytes.
+# Git blobs retain normalized LF; the original receipt hashes remain unchanged.
+docs/evidence/m0-bootstrap/environment-enumeration-20261113-0933.json text eol=crlf
+docs/evidence/m0-bootstrap/foundry-v3-module-install-20261113-1045.json text eol=crlf
+docs/evidence/m0-bootstrap/chatgpt-edit-build-repair-20261113-1001.json text eol=crlf
