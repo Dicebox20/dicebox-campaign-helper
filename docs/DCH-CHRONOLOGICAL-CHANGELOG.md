@@ -580,3 +580,23 @@ Generated from exact local `turn-ledger.jsonl` (179 records; original transcript
 - **Verification weakness — characterized:** the unchanged original verifier accepted nine invalid snapshots, including incomplete or duplicate search indexes, altered/missing records, held-source admission and schema drift. The proposed strict comparator passed all 13 characterization cases, including the positive recovery candidate and fail-closed negatives. It supplements rather than replaces the original verifier's limited checks. No production verifier change.
 - **Durable reservation — research only:** 17 new local process-persistence, contention, crash and no-replay tests plus all 44 existing synthetic credit-admission regressions passed (61/61). All identities, prices, grant and receipt observations are invented. No real provider, account, billing, credential, streaming-cost, global-writer or power-loss proof. Existing ordinary-ChatGPT requirement unchanged; official external app plan usage still uses Work/Codex allowance or applicable credits.
 - **Coordination:** previously assigned work remains held without duplicate dispatch; main Bridge unavailable and compatible stored Canary route alone does not establish native delivery. Canonical writer, provider decision, live isolation, compiler/repair history and Foundry acceptance remain open. No product, canonical database, account, billing or Foundry changes. M0 ACTIVE / NOT_ACCEPTED, **0/8**.
+
+---
+
+## December 25, 2026 — Native terminal relay direction
+
+Owner-directed planning: retain ordinary ChatGPT as primary reasoning and creative operator; local models (Bionic/WebAI) are optional and deferred. No mandatory MCP for internal execution, no automatic substitution with Codex/Work/SIWC allowances or separately billed API. Preserve the November 19 UI freeze and existing Foundry MCP until native parity is verified. Start with explicit user-mediated structured text exchange, not automated browser extraction or restriction bypass. Supported automatic Instant transport remains unverified/blocked.
+
+Reuse Cycle020's typed native handlers, permission/recovery boundaries and existing persistent PowerShell host where dependency and license review permits. Prefer JSON lines over parent-owned stdin/stdout; optional current-user-only named pipe for independent processes. Keep Windows clipboard untouched during local execution. Durable request IDs, bounded scope, receipts, approval, deduplication and recovery are mandatory.
+
+Execution sequence (subordinate to M0–M5):
+- R0: reconcile source/governance and writer/predecessor authority; isolate exact baseline and verify toolchain; inspect host dependencies.
+- R1: fixed harmless native canary, receipt, malformed/duplicate/timeout/restart/denied-scope tests, no arbitrary shell execution.
+- R2: user-mediated text roundtrip, batch receipts and clipboard preservation.
+- R3: native read-only Foundry dispatcher in disposable fixture, retain MCP.
+- R4: approved isolated edit/build/test/recovery and installation proof.
+- R5: separately verify supported ordinary ChatGPT connection, entitlement, continuity and UI parity.
+
+Persistent versioned art direction, Foundry scene generation profiles, geographic linkage and conversation continuity remain requirements. No formal acceptance promotion: M0 NOT_ACCEPTED 0/8. No production implementation, provider, Foundry or UI change in this planning unit.
+
+Evidence reconciliation: private-testing release deployed December 16 from Cycle020 commit 315c9924e41af1ce2606ede77858e3c1aa537769; deployment receipt and executable hash matched in local read-only audit. Authenticated chat untested in that release. Clean detached source observed; separate changed checkouts preserved. No native relay test performed. Historical November snapshot retained.
