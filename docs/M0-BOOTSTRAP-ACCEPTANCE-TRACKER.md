@@ -33,3 +33,23 @@ Worker A's first M0 preflight was blocked before mutation in an unclean checkout
 The checker validates the canonical roadmap hash, active M0 priority, pending acceptance, criteria order, receipt path containment and receipt content hashes. It always reports milestoneAcceptance NOT_ACCEPTED; complete receipts are eligible only for independent review. Actual host actions, native transcripts and installed runtime state must be reviewed before any acceptance decision.
 
 Evidence receipts, when available, belong under docs/evidence/m0-bootstrap and must be SHA-256-attested in the JSON register. An inbox-staged message cannot substitute for a verified live delivery.
+
+---
+
+## December 25, 2026 — Native terminal relay direction
+
+Owner-directed planning: retain ordinary ChatGPT as primary reasoning and creative operator; local models (Bionic/WebAI) are optional and deferred. No mandatory MCP for internal execution, no automatic substitution with Codex/Work/SIWC allowances or separately billed API. Preserve the November 19 UI freeze and existing Foundry MCP until native parity is verified. Start with explicit user-mediated structured text exchange, not automated browser extraction or restriction bypass. Supported automatic Instant transport remains unverified/blocked.
+
+Reuse Cycle020's typed native handlers, permission/recovery boundaries and existing persistent PowerShell host where dependency and license review permits. Prefer JSON lines over parent-owned stdin/stdout; optional current-user-only named pipe for independent processes. Keep Windows clipboard untouched during local execution. Durable request IDs, bounded scope, receipts, approval, deduplication and recovery are mandatory.
+
+Execution sequence (subordinate to M0–M5):
+- R0: reconcile source/governance and writer/predecessor authority; isolate exact baseline and verify toolchain; inspect host dependencies.
+- R1: fixed harmless native canary, receipt, malformed/duplicate/timeout/restart/denied-scope tests, no arbitrary shell execution.
+- R2: user-mediated text roundtrip, batch receipts and clipboard preservation.
+- R3: native read-only Foundry dispatcher in disposable fixture, retain MCP.
+- R4: approved isolated edit/build/test/recovery and installation proof.
+- R5: separately verify supported ordinary ChatGPT connection, entitlement, continuity and UI parity.
+
+Persistent versioned art direction, Foundry scene generation profiles, geographic linkage and conversation continuity remain requirements. No formal acceptance promotion: M0 NOT_ACCEPTED 0/8. No production implementation, provider, Foundry or UI change in this planning unit.
+
+Original eight criteria and states retained. R1/R2 receipts are local execution evidence only, not authenticated ChatGPT control; R5 is a separate acceptance gate. Do not change the pinned historical checker/register or roadmap fingerprint without governance reconciliation.
