@@ -2,7 +2,8 @@
     "schemaVersion":  "1.0.0",
     "programMilestone":  "M0",
     "roadmapFile":  "docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
-    "roadmapSha256":  "3E400D33D2EEE5B5163D9A26E4E8E7F2F199F7E6A2B2368F95ECA667825DF936",
+    "roadmapSha256":  "E786753F5CB9A8CD5342A6CC2B9D455C3333F4D22AD5682FF460FAE75FF58584",
+    "originalRoadmapSha256": "3E400D33D2EEE5B5163D9A26E4E8E7F2F199F7E6A2B2368F95ECA667825DF936",
     "recordStatus":  "NOT_ACCEPTED",
     "evidenceRoot":  "docs/evidence/m0-bootstrap",
     "criteria":  [
