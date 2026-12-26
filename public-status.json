@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-06T21:43:28Z",
+  "reviewedAt": "2026-12-26T03:49:36Z",
   "activeMilestone": {
     "id": "M0",
     "title": "Ordinary ChatGPT in the existing Campaign Assistant"
@@ -9,8 +9,18 @@
   "verifiedCriteria": 0,
   "totalCriteria": 8,
   "source": {
-    "commit": "4b02943824344bab5b00474eb7b3953c75d5836b",
-    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/4b02943824344bab5b00474eb7b3953c75d5836b/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
-    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/4b02943824344bab5b00474eb7b3953c75d5836b/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
+    "commit": "f250feb2a950a117bb15caa474b4903dccff8b22",
+    "roadmapUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/f250feb2a950a117bb15caa474b4903dccff8b22/docs/DCH-ROADMAP-v2-LIBRARY-CANONICAL.md",
+    "changelogUrl": "https://github.com/Dicebox20/dicebox-campaign-helper/blob/f250feb2a950a117bb15caa474b4903dccff8b22/docs/DCH-CHRONOLOGICAL-CHANGELOG.md"
+  },
+  "engineeringProgress": {
+    "summary": "Native terminal relay development direction documented; implementation not started.",
+    "items": [
+      "Canonical roadmap, changelog and M0 tracker updated.",
+      "Roadmap fingerprint dependencies reconciled; existing evidence integrity gate and ten self-tests passed in an isolated checkout.",
+      "Historical evidence receipts and original acceptance criteria preserved.",
+      "Native PowerShell execution is the planned internal execution path; supported ordinary ChatGPT automatic transport remains unverified."
+    ],
+    "next": "R0: establish isolated development baseline, reconcile writer authority and verify reusable PowerShell host dependencies. R1: prove bounded native canary and correlated receipt without MCP."
   }
 }
